@@ -42,6 +42,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "CodeChanges.Controllers.GitFileController",
+    "Method": "DeleteProduct",
+    "RelativePath": "api/GitFile/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CodeChanges.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",
